@@ -1,0 +1,82 @@
+/* Variables de color */
+:root {
+  --primary:   #4361ee;
+  --success:   #2dc653;
+  --warning:   #f4a261;
+  --danger:    #e63946;
+  --dark:      #1d3557;
+  --light-bg:  #f8f9fa;
+}
+
+body {
+  background-color: var(--light-bg);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Navbar */
+.navbar {
+  background-color: var(--dark) !important;
+}
+
+.navbar-brand {
+  font-weight: 700;
+  font-size: 1.3rem;
+  color: white !important;
+}
+
+.nav-link {
+  color: rgba(255,255,255,0.8) !important;
+  font-weight: 500;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: white !important;
+}
+
+/* Tarjetas del dashboard */
+.card-stat {
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+  transition: transform 0.2s;
+}
+
+.card-stat:hover {
+  transform: translateY(-4px);
+}
+
+.card-stat .icon {
+  font-size: 2.5rem;
+}
+
+/* Tablas */
+.table thead {
+  background-color: var(--dark);
+  color: white;
+}
+
+.table-hover tbody tr:hover {
+  background-color: #eef2ff;
+}
+
+/* Botones */
+.btn-primary {
+  background-color: var(--primary);
+  border-color: var(--primary);
+}
+
+/* Alertas de stock */
+.badge-stock-ok      { background-color: var(--success); }
+.badge-stock-warning { background-color: var(--warning); }
+.badge-stock-danger  { background-color: var(--danger);  }
+
+/* Modal */
+.modal-header {
+  background-color: var(--dark);
+  color: white;
+}
+
+.modal-header .btn-close {
+  filter: invert(1);
+}
